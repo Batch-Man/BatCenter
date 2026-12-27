@@ -11,7 +11,7 @@ REM The algorithm of this program repeats for loop only 13 times for each call f
 REM It makes it fast and efficient for calculating the length of longer strings...
 REM  It can calculate upto 8100 aprox. characters...
 
-REM Get More Extensions Like this @ www.thebateam.org
+REM Get More Extensions Like this @ https://batch-man.com
 
 REM It is an upgrade to the older getlen.exe function, which was created using cpp's getlen function...
 Set ver=3.0
@@ -60,5 +60,5 @@ Echo.
 Echo. Call Getlen "Karan Veer Chouhan"
 Echo. Echo. %%Errorlevel%%
 Echo.
-ECHo. #TheBATeam
+ECHo. #TheBATeam ^(Now Batch-Man^)
 Goto :End
